@@ -20,7 +20,7 @@
 project = 'musicdl'
 copyright = '2018-2030, Zhenchao Jin'
 author = 'Zhenchao Jin'
-release = '2.13.11'
+release = '1.4.0'
 
 # -- General configuration ---------------------------------------------------
 
